@@ -19,11 +19,14 @@ public class Main {
 
         System.out.println("\nToString (Implicit): " + homeLoan);
         System.out.println("ToString (Implicit): " + personalLoan);
+        System.out.println("\nToString (Explicit):");
+        System.out.println(homeLoan.toString());
+        System.out.println(personalLoan.toString());
 
         LoanService loanService = new LoanService();
 
-        loanService.printEMIDetails(homeLoan);
-        loanService.printEMIDetails(personalLoan);
+       // loanService.printEMIDetails(homeLoan);
+        //loanService.printEMIDetails(personalLoan);
     }
 }
 
